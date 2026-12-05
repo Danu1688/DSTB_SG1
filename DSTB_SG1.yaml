@@ -91,117 +91,96 @@ proxies:
     path: /trojan
     headers:
       Host: sg2.nathaya.web.id
-#============= TRIK EDU VMESS WS BOLAK BALIK DSTB ID ======================
-- name: B_DstbID1_VMS-EDU-CDN1
-  type: vmess
+#============= TRIK EDU TROJAN WS BOLAK BALIK DSTB ID ======================
+- name: B_DstbID1_TJ-EDU-CDN1
+  type: trojan
   server: 104.17.3.81
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: id2.nathaya.web.id
   skip-cert-verify: true
-  servername: id2.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: id2.nathaya.web.id
-- name: B_DstbID1_VMS-EDU-CDN2
-  type: vmess
+- name: B_DstbID1_TJ-EDU-CDN2
+  type: trojan
   server: 172.67.73.39
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: id2.nathaya.web.id
   skip-cert-verify: true
-  servername: id2.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: id2.nathaya.web.id
-- name: B_DstbID1_VMS-EDU-WS1
-  type: vmess
+- name: B_DstbID1_TJ-EDU-WS1
+  type: trojan
   server: edu.ruangguru.com
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: id2.nathaya.web.id
   skip-cert-verify: true
-  servername: id2.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: id2.nathaya.web.id
-- name: B_DstbID1_VMS-EDU-WC1
-  type: vmess
+- name: B_DstbID1_TJ-EDU-WC1
+  type: trojan
   server: support.zoom.us
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: zoomgov.nathaya.web.id
   skip-cert-verify: true
-  servername: zoomgov.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: id2.nathaya.web.id
-- name: B_DstbID1_VMS-EDU-WC2
-  type: vmess
+- name: B_DstbID1_TJ-EDU-WC2
+  type: trojan
   server: support.zoom.us
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: support.nathaya.web.id
   skip-cert-verify: true
-  servername: support.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: id2.nathaya.web.id
-- name: B_DstbID1_VMS-EDU-WC3
-  type: vmess
+- name: B_DstbID1_TJ-EDU-WC3
+  type: trojan
   server: support.zoom.us
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: support.zoom.us.id2.nathaya.web.id
   skip-cert-verify: true
-  servername: support.zoom.us.id2.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: support.zoom.us.id2.nathaya.web.id
-- name: B_DstbID1_VMS-WA-CDN1
-  type: vmess
+- name: B_DstbID1_TJ-WA-CDN1
+  type: trojan
   server: 104.18.1.196
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: id2.nathaya.web.id
   skip-cert-verify: true
-  servername: id2.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: id2.nathaya.web.id
 #============= TRIK OPOK TROJAN BOLAK BALIK NAVER DSTB SG ======================
@@ -218,20 +197,17 @@ proxies:
     path: /trojan
     headers:
       Host: sg2.nathaya.web.id
-#============= TRIK OPOK VMESS BOLAK BALIK NAVER DSTB ID ======================
-- name: B_DstbID1_VMS-CDN-Naver
-  type: vmess
-  server: plus-store.naver.com
+#============= TRIK OPOK TROJAN BOLAK BALIK NAVER DSTB ID ======================
+- name: B_DstbID1_TJ-CDN-Naver
+  type: trojan
+  server: plus-store.naver.com 
   port: 443
-  uuid: 4caf156a-3309-4105-8388-d388eb9e1105
-  alterId: 0
-  cipher: auto
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  tls: true
+  sni: id2.nathaya.web.id
   skip-cert-verify: true
-  servername: id2.nathaya.web.id
   network: ws
   ws-opts:
-    path: /whatever/vmess
+    path: /trojan-ws
     headers:
       Host: id2.nathaya.web.id
