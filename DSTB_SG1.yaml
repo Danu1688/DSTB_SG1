@@ -98,39 +98,39 @@ proxies:
   port: 443
   password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  sni: id2.nathaya.web.id
+  sni: id1.nathaya.web.id
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: id2.nathaya.web.id
+      Host: id1.nathaya.web.id
 - name: B_DstbID1_TJ-EDU-CDN2
   type: trojan
   server: 172.67.73.39
   port: 443
   password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  sni: id2.nathaya.web.id
+  sni: id1.nathaya.web.id
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: id2.nathaya.web.id
+      Host: id1.nathaya.web.id
 - name: B_DstbID1_TJ-EDU-WS1
   type: trojan
   server: edu.ruangguru.com
   port: 443
   password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  sni: id2.nathaya.web.id
+  sni: id1.nathaya.web.id
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: id2.nathaya.web.id
+      Host: id1.nathaya.web.id
 - name: B_DstbID1_TJ-EDU-WC1
   type: trojan
   server: support.zoom.us
@@ -141,9 +141,9 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: id2.nathaya.web.id
+      Host: id1.nathaya.web.id
 - name: B_DstbID1_TJ-EDU-WC2
   type: trojan
   server: support.zoom.us
@@ -154,35 +154,35 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: id2.nathaya.web.id
+      Host: id1.nathaya.web.id
 - name: B_DstbID1_TJ-EDU-WC3
   type: trojan
   server: support.zoom.us
   port: 443
   password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  sni: support.zoom.us.id2.nathaya.web.id
+  sni: support.zoom.us.id1.nathaya.web.id
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: support.zoom.us.id2.nathaya.web.id
+      Host: support.zoom.us.id1.nathaya.web.id
 - name: B_DstbID1_TJ-WA-CDN1
   type: trojan
   server: 104.18.1.196
   port: 443
   password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  sni: id2.nathaya.web.id
+  sni: id1.nathaya.web.id
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: id2.nathaya.web.id
+      Host: id1.nathaya.web.id
 #============= TRIK OPOK TROJAN BOLAK BALIK NAVER DSTB SG ======================
 - name: B_DstbSG1_TJ-CDN-Naver
   type: trojan
@@ -204,10 +204,10 @@ proxies:
   port: 443
   password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
   udp: true
-  sni: id2.nathaya.web.id
+  sni: id1.nathaya.web.id
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /trojan-ws
+    path: /trojan
     headers:
-      Host: id2.nathaya.web.id
+      Host: id1.nathaya.web.id
